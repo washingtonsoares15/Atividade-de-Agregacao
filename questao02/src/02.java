@@ -1,0 +1,2 @@
+// O que acontece se uma classe for programada como final? E se um atributo for “setado” como final? 
+// R: A classe não poderá ser herdade, significando que não poderá criar subclasses. O valor atribuído a ele se tornnaria imutável após a inicialização. 
